@@ -12,7 +12,7 @@ Currently in testing software, there is a nearly unlimited number of tests and a
 
 
 
-![Github logo](http://www.aha.io/assets/integration_logos/github-bb449e0ffbacbcb7f9c703db85b1cf0b.png)
+![Github Logo](http://www.aha.io/assets/integration_logos/github-bb449e0ffbacbcb7f9c703db85b1cf0b.png)
 
 This page was written on [Github] (https://github.com/).
 

@@ -8,6 +8,14 @@ Software testing is thoroughly conducted to ensure a that a product or service i
 
 Currently in testing software, there is a nearly unlimited number of tests and approaches for product / service application testing. Due to the extraordinary amount of approaches, only certain ones are utilized as to give the most informative approach to the testing of the software.
 
+_**Software Testing Guidelines**_:
+- meets the requirements that guided its design and development,
+- responds correctly to all kinds of inputs,
+- performs its functions within an acceptable time,
+- is sufficiently usable,
+- can be installed and run in its intended environments, and
+- achieves the general result its stakeholders desire.
+
 >As the number of possible tests for even simple software components is practically infinite, all software testing uses some strategy to select tests that are feasible for the available time and resources.
 
 
